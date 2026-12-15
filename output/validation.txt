@@ -1,0 +1,171 @@
+OK [62.93ms] parts=57 unit=mm
+- antenna: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=225.549 bbox=[20.00,-2.00,238.00]..[24.00,2.00,256.00] size=[4.00,4.00,18.00]
+  tags: bottom(1) side(48) top(1)
+- antenna_tip: V=266 F=288 WT=ok NM=0 B=0 g=0 vol=508.819 bbox=[17.00,-5.00,253.00]..[27.00,5.00,263.00] size=[10.00,10.00,10.00]
+  tags: surface(288)
+- backpack: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=35156.614 bbox=[-24.50,19.00,141.00]..[24.50,37.00,181.00] size=[49.00,18.00,40.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- chest_panel: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=10254.815 bbox=[-30.50,-25.50,145.00]..[30.50,-20.50,179.00] size=[61.00,5.00,34.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- chin: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=248.028 bbox=[-11.00,-21.50,205.00]..[11.00,-18.50,209.00] size=[22.00,3.00,4.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- head: V=80 F=114 WT=ok NM=0 B=0 g=0 vol=96786.613 bbox=[-32.00,-19.50,201.50]..[32.00,19.50,240.50] size=[64.00,39.00,39.00]
+  tags: back(1) bevel(36) bevel_corner(72) bottom(1) front(1) left(1) right(1) top(1)
+- hips: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=40816.070 bbox=[-32.50,-15.00,100.50]..[32.50,15.00,121.50] size=[65.00,30.00,21.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- left_boot: V=80 F=114 WT=ok NM=0 B=0 g=0 vol=28688.698 bbox=[-42.00,-28.50,7.50]..[-8.00,16.50,26.50] size=[34.00,45.00,19.00]
+  tags: back(1) bevel(36) bevel_corner(72) bottom(1) front(1) left(1) right(1) top(1)
+- left_chest_badge: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=71.491 bbox=[-26.00,-28.00,170.00]..[-16.00,-26.00,174.00] size=[10.00,2.00,4.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- left_claw_a: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=422.905 bbox=[-70.00,-5.00,66.50]..[-64.00,1.00,81.50] size=[6.00,6.00,15.00]
+  tags: bottom(1) side(48) top(1)
+- left_claw_b: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=422.905 bbox=[-54.00,-5.00,66.50]..[-48.00,1.00,81.50] size=[6.00,6.00,15.00]
+  tags: bottom(1) side(48) top(1)
+- left_cuff: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=3467.380 bbox=[-71.50,-16.00,98.50]..[-46.50,12.00,103.50] size=[25.00,28.00,5.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- left_ear: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=2506.103 bbox=[-39.00,-10.00,211.00]..[-31.00,10.00,231.00] size=[8.00,20.00,20.00]
+  tags: bottom(1) side(48) top(1)
+- left_elbow: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=7518.309 bbox=[-69.00,-12.00,127.00]..[-49.00,12.00,147.00] size=[20.00,24.00,20.00]
+  tags: bottom(1) side(48) top(1)
+- left_eye: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=134.514 bbox=[-21.50,-24.00,221.50]..[-6.50,-22.00,226.50] size=[15.00,2.00,5.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- left_forearm: V=80 F=114 WT=ok NM=0 B=0 g=0 vol=19126.730 bbox=[-71.00,-15.50,100.00]..[-47.00,11.50,130.00] size=[24.00,27.00,30.00]
+  tags: back(1) bevel(36) bevel_corner(72) bottom(1) front(1) left(1) right(1) top(1)
+- left_knee: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=10992.394 bbox=[-36.00,-14.50,54.00]..[-14.00,14.50,76.00] size=[22.00,29.00,22.00]
+  tags: bottom(1) side(48) top(1)
+- left_kneecap: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=865.158 bbox=[-33.50,-18.00,58.50]..[-16.50,-14.00,71.50] size=[17.00,4.00,13.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- left_palm: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=4518.222 bbox=[-70.00,-10.00,78.50]..[-48.00,6.00,91.50] size=[22.00,16.00,13.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- left_pauldron: V=80 F=114 WT=ok NM=0 B=0 g=0 vol=19838.726 bbox=[-70.00,-17.50,169.00]..[-46.00,17.50,193.00] size=[24.00,35.00,24.00]
+  tags: back(1) bevel(36) bevel_corner(72) bottom(1) front(1) left(1) right(1) top(1)
+- left_shin: V=80 F=114 WT=ok NM=0 B=0 g=0 vol=17906.732 bbox=[-36.50,-12.00,26.50]..[-13.50,12.00,59.50] size=[23.00,24.00,33.00]
+  tags: back(1) bevel(36) bevel_corner(72) bottom(1) front(1) left(1) right(1) top(1)
+- left_shoulder: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=9529.456 bbox=[-55.00,-13.00,164.00]..[-37.00,13.00,190.00] size=[18.00,26.00,26.00]
+  tags: bottom(1) side(48) top(1)
+- left_sole: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=15767.844 bbox=[-43.00,-31.50,0.00]..[-7.00,17.50,9.00] size=[36.00,49.00,9.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- left_thigh: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=13923.447 bbox=[-35.50,-11.50,73.50]..[-14.50,11.50,102.50] size=[21.00,23.00,29.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- left_thigh_plate: V=80 F=114 WT=ok NM=0 B=0 g=0 vol=3658.782 bbox=[-36.50,-16.50,76.00]..[-13.50,-9.50,100.00] size=[23.00,7.00,24.00]
+  tags: back(1) bevel(36) bevel_corner(72) bottom(1) front(1) left(1) right(1) top(1)
+- left_toe: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=603.436 bbox=[-38.00,-30.50,13.00]..[-12.00,-27.50,21.00] size=[26.00,3.00,8.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- left_upper_arm: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=9920.648 bbox=[-67.50,-10.50,142.00]..[-50.50,10.50,170.00] size=[17.00,21.00,28.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- left_wrist: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=1534.988 bbox=[-66.00,-9.00,89.00]..[-52.00,5.00,99.00] size=[14.00,14.00,10.00]
+  tags: bottom(1) side(48) top(1)
+- neck: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=6315.379 bbox=[-12.00,-12.00,188.00]..[12.00,12.00,202.00] size=[24.00,24.00,14.00]
+  tags: bottom(1) side(48) top(1)
+- reactor: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=400.976 bbox=[-8.00,-31.00,157.00]..[8.00,-29.00,173.00] size=[16.00,2.00,16.00]
+  tags: bottom(1) side(48) top(1)
+- reactor_rim: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=1516.192 bbox=[-11.00,-29.00,154.00]..[11.00,-25.00,176.00] size=[22.00,4.00,22.00]
+  tags: bottom(1) side(48) top(1)
+- right_boot: V=80 F=114 WT=ok NM=0 B=0 g=0 vol=28688.698 bbox=[8.00,-28.50,7.50]..[42.00,16.50,26.50] size=[34.00,45.00,19.00]
+  tags: back(1) bevel(36) bevel_corner(72) bottom(1) front(1) left(1) right(1) top(1)
+- right_chest_badge: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=71.491 bbox=[16.00,-28.00,170.00]..[26.00,-26.00,174.00] size=[10.00,2.00,4.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- right_claw_a: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=422.905 bbox=[48.00,-5.00,66.50]..[54.00,1.00,81.50] size=[6.00,6.00,15.00]
+  tags: bottom(1) side(48) top(1)
+- right_claw_b: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=422.905 bbox=[64.00,-5.00,66.50]..[70.00,1.00,81.50] size=[6.00,6.00,15.00]
+  tags: bottom(1) side(48) top(1)
+- right_cuff: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=3467.380 bbox=[46.50,-16.00,98.50]..[71.50,12.00,103.50] size=[25.00,28.00,5.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- right_ear: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=2506.103 bbox=[31.00,-10.00,211.00]..[39.00,10.00,231.00] size=[8.00,20.00,20.00]
+  tags: bottom(1) side(48) top(1)
+- right_elbow: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=7518.309 bbox=[49.00,-12.00,127.00]..[69.00,12.00,147.00] size=[20.00,24.00,20.00]
+  tags: bottom(1) side(48) top(1)
+- right_eye: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=134.514 bbox=[6.50,-24.00,221.50]..[21.50,-22.00,226.50] size=[15.00,2.00,5.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- right_forearm: V=80 F=114 WT=ok NM=0 B=0 g=0 vol=19126.730 bbox=[47.00,-15.50,100.00]..[71.00,11.50,130.00] size=[24.00,27.00,30.00]
+  tags: back(1) bevel(36) bevel_corner(72) bottom(1) front(1) left(1) right(1) top(1)
+- right_knee: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=10992.394 bbox=[14.00,-14.50,54.00]..[36.00,14.50,76.00] size=[22.00,29.00,22.00]
+  tags: bottom(1) side(48) top(1)
+- right_kneecap: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=865.158 bbox=[16.50,-18.00,58.50]..[33.50,-14.00,71.50] size=[17.00,4.00,13.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- right_palm: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=4518.222 bbox=[48.00,-10.00,78.50]..[70.00,6.00,91.50] size=[22.00,16.00,13.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- right_pauldron: V=80 F=114 WT=ok NM=0 B=0 g=0 vol=19838.726 bbox=[46.00,-17.50,169.00]..[70.00,17.50,193.00] size=[24.00,35.00,24.00]
+  tags: back(1) bevel(36) bevel_corner(72) bottom(1) front(1) left(1) right(1) top(1)
+- right_shin: V=80 F=114 WT=ok NM=0 B=0 g=0 vol=17906.732 bbox=[13.50,-12.00,26.50]..[36.50,12.00,59.50] size=[23.00,24.00,33.00]
+  tags: back(1) bevel(36) bevel_corner(72) bottom(1) front(1) left(1) right(1) top(1)
+- right_shoulder: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=9529.456 bbox=[37.00,-13.00,164.00]..[55.00,13.00,190.00] size=[18.00,26.00,26.00]
+  tags: bottom(1) side(48) top(1)
+- right_sole: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=15767.844 bbox=[7.00,-31.50,0.00]..[43.00,17.50,9.00] size=[36.00,49.00,9.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- right_thigh: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=13923.447 bbox=[14.50,-11.50,73.50]..[35.50,11.50,102.50] size=[21.00,23.00,29.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- right_thigh_plate: V=80 F=114 WT=ok NM=0 B=0 g=0 vol=3658.782 bbox=[13.50,-16.50,76.00]..[36.50,-9.50,100.00] size=[23.00,7.00,24.00]
+  tags: back(1) bevel(36) bevel_corner(72) bottom(1) front(1) left(1) right(1) top(1)
+- right_toe: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=603.436 bbox=[12.00,-30.50,13.00]..[38.00,-27.50,21.00] size=[26.00,3.00,8.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- right_upper_arm: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=9920.648 bbox=[50.50,-10.50,142.00]..[67.50,10.50,170.00] size=[17.00,21.00,28.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- right_wrist: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=1534.988 bbox=[52.00,-9.00,89.00]..[66.00,5.00,99.00] size=[14.00,14.00,10.00]
+  tags: bottom(1) side(48) top(1)
+- torso: V=80 F=114 WT=ok NM=0 B=0 g=0 vol=189306.544 bbox=[-39.00,-21.00,132.00]..[39.00,21.00,190.00] size=[78.00,42.00,58.00]
+  tags: back(1) bevel(36) bevel_corner(72) bottom(1) front(1) left(1) right(1) top(1)
+- vent_1: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=151.477 bbox=[-15.50,-23.50,140.00]..[15.50,-20.50,142.00] size=[31.00,3.00,2.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- vent_2: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=151.477 bbox=[-15.50,-23.50,145.00]..[15.50,-20.50,147.00] size=[31.00,3.00,2.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- visor: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=6115.903 bbox=[-27.00,-22.50,211.50]..[27.00,-17.50,234.50] size=[54.00,5.00,23.00]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- waist: V=96 F=50 WT=ok NM=0 B=0 g=0 vol=16289.669 bbox=[-20.00,-20.00,120.50]..[20.00,20.00,133.50] size=[40.00,40.00,13.00]
+  tags: bottom(1) side(48) top(1)
+diff: +antenna (vol=225.549); +antenna_tip (vol=508.819); +backpack (vol=35156.614); +chest_panel (vol=10254.815); +chin (vol=248.028); +head (vol=96786.613); +hips (vol=40816.070); +left_boot (vol=28688.698); +left_chest_badge (vol=71.491); +left_claw_a (vol=422.905); +left_claw_b (vol=422.905); +left_cuff (vol=3467.380); +left_ear (vol=2506.103); +left_elbow (vol=7518.309); +left_eye (vol=134.514); +left_forearm (vol=19126.730); +left_knee (vol=10992.394); +left_kneecap (vol=865.158); +left_palm (vol=4518.222); +left_pauldron (vol=19838.726); +left_shin (vol=17906.732); +left_shoulder (vol=9529.456); +left_sole (vol=15767.844); +left_thigh (vol=13923.447); +left_thigh_plate (vol=3658.782); +left_toe (vol=603.436); +left_upper_arm (vol=9920.648); +left_wrist (vol=1534.988); +neck (vol=6315.379); +reactor (vol=400.976); +reactor_rim (vol=1516.192); +right_boot (vol=28688.698); +right_chest_badge (vol=71.491); +right_claw_a (vol=422.905); +right_claw_b (vol=422.905); +right_cuff (vol=3467.380); +right_ear (vol=2506.103); +right_elbow (vol=7518.309); +right_eye (vol=134.514); +right_forearm (vol=19126.730); +right_knee (vol=10992.394); +right_kneecap (vol=865.158); +right_palm (vol=4518.222); +right_pauldron (vol=19838.726); +right_shin (vol=17906.732); +right_shoulder (vol=9529.456); +right_sole (vol=15767.844); +right_thigh (vol=13923.447); +right_thigh_plate (vol=3658.782); +right_toe (vol=603.436); +right_upper_arm (vol=9920.648); +right_wrist (vol=1534.988); +torso (vol=189306.544); +vent_1 (vol=151.477); +vent_2 (vol=151.477); +visor (vol=6115.903); +waist (vol=16289.669)
+WARN: line 4 ('vent_1'): bevel: width=1 clamped to 0.9000 to fit edge geometry | line 4 ('vent_2'): bevel: width=1 clamped to 0.9000 to fit edge geometry
+lint[WARN|PART_INTERSECTION]: antenna<->antenna_tip: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: antenna<->head: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: backpack<->torso: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: chest_panel<->reactor_rim: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: chest_panel<->torso: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: chest_panel<->vent_2: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: chin<->head: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: head<->left_ear: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: head<->neck: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: head<->right_ear: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: head<->visor: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: hips<->left_thigh: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: hips<->right_thigh: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: hips<->waist: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_boot<->left_sole: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_boot<->left_toe: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_claw_a<->left_palm: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_claw_b<->left_palm: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_cuff<->left_forearm: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_cuff<->left_wrist: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_elbow<->left_forearm: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_elbow<->left_upper_arm: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_eye<->visor: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_knee<->left_kneecap: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_knee<->left_shin: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_knee<->left_thigh: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_palm<->left_wrist: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_pauldron<->left_shoulder: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_pauldron<->left_upper_arm: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_shoulder<->left_upper_arm: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_shoulder<->torso: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: left_thigh<->left_thigh_plate: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: neck<->torso: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_boot<->right_sole: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_boot<->right_toe: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_claw_a<->right_palm: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_claw_b<->right_palm: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_cuff<->right_forearm: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_cuff<->right_wrist: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_elbow<->right_forearm: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_elbow<->right_upper_arm: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_eye<->visor: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_knee<->right_kneecap: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_knee<->right_shin: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_knee<->right_thigh: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_palm<->right_wrist: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_pauldron<->right_shoulder: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_pauldron<->right_upper_arm: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_shoulder<->right_upper_arm: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_shoulder<->torso: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: right_thigh<->right_thigh_plate: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: torso<->vent_1: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: torso<->vent_2: parts volumetrically interpenetrate (add clearance or boolean-union)
+lint[WARN|PART_INTERSECTION]: torso<->waist: parts volumetrically interpenetrate (add clearance or boolean-union)
